@@ -16,5 +16,5 @@ Scratch space for now:
     DEST=cisco
     _EOF_
     zcat /usr/share/doc/snmp-mibs-downloader/examples/ciscolist.gz  | grep -Ev '(CISCO-802-TAP-MIB|CISCO-IP-TAP-CAPABILITY|CISCO-IP-TAP-MIB|CISCO-SYS-INFO-LOG-MIB|CISCO-TAP2-CAPABILITY|CISCO-TAP2-MIB|CISCO-TAP-MIB|CISCO-USER-CONNECTION-TAP-MIB)' | sudo tee /etc/snmp-mibs-downloader/ciscolist
-    echo "ENTITY-MIB.my\t\t\tENTITY-MIB" >> /etc/snmp-mibs-downloader/ciscolist
+    echo -e "ENTITY-MIB.my\t\t\tENTITY-MIB" >> /etc/snmp-mibs-downloader/ciscolist
     download-mibs
