@@ -4,7 +4,10 @@ Scratch space for now:
 
     apt-get install snmp-mibs-downloader
     # Enable MIBS
-    :> /etc/snmp/snmp.conf
+    cat << _EOF_ > /etc/snmp/snmp.conf
+    mibs ALL
+    mibdirs /usr/share/mibs/ietf:/usr/share/mibs/iana:/usr/share/mibs/netsnmp:/usr/share/mibs/cisco
+    _EOF_
     # Add cisco to /etc/snmp-mibs-downloader/snmp-mibs-downloader.conf on AUTOLOAD
     cat << _EOF_ > /etc/snmp-mibs-downloader/cisco.conf
     HOST=ftp://ftp.cisco.com
